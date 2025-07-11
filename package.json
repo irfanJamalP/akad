@@ -1,0 +1,17 @@
+{
+  "name": "lovebook-app",
+  "version": "1.0.0",
+  "description": "CodeIgniter application for Lovebook",
+  "main": "index.php",
+  "scripts": {
+    "build": "composer install --no-dev --optimize-autoloader",
+    "start": "php -S localhost:8000 index.php",
+    "dev": "php -S localhost:8000 index.php"
+  },
+  "dependencies": {
+    "highcharts": "^10.3.1"
+  },
+  "engines": {
+    "php": ">=7.4"
+  }
+}
